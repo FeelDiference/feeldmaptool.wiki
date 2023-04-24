@@ -1,7 +1,7 @@
 # MapTool for GTAV Mapping. (3ds max)
 
  ##  Opportunities:
-1. Create portal coordinates vertex by vertex method.
+1. Create portal coordinates vertex by vertex method. (only in editable poly objects)
 2. Show/Hide all collision in your scene. 
 3. Place all object in MLO room, on them coordinates. (Recognize your MLO room and work directly from choosen)
 4. Delete non custom object from export in GIMS.
